@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security issue
+    url: https://findvyb.com/security
+    about: Please report security issues privately to support@findvyb.com, not in a public issue.
+  - name: Help setting up
+    url: https://findvyb.com/mac/start
+    about: Step-by-step setup with pictures.

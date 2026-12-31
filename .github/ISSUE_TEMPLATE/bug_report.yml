@@ -1,0 +1,36 @@
+name: Bug report
+description: Something in VYB Desktop for Mac didn't work as expected.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please don't paste passwords, codes, email addresses or private screenshots here: this repository is public.
+  - type: input
+    id: version
+    attributes:
+      label: VYB Desktop version
+      description: VYB Desktop › Settings shows it, for example 0.5.13.
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: macOS 15.2
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you asked VYB to do, what it did, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to see it again
+      placeholder: |
+        1. ...
+        2. ...
